@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hedge Fund 13F Holdings Tracker · What 20 Top Hedge Funds Are Buying</title>
+  <meta name="description" content="A free dashboard of 13F holdings for 20 top hedge funds, including Bridgewater, Citadel, Renaissance, Pershing Square and Baupost. See what they own, what they're buying and how their picks have performed, straight from SEC filings.">
+  <link rel="canonical" href="https://ravalip.com/hedge-fund-13f/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hedge Fund 13F Holdings Tracker">
+  <meta property="og:description" content="What 20 top hedge funds are buying, from their SEC 13F filings: current holdings, trends over the past year, and under-the-radar picks.">
+  <meta property="og:url" content="https://ravalip.com/hedge-fund-13f/">
+  <meta property="og:image" content="https://ravalip.com/images/projects/13f.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hedge Fund 13F Holdings Tracker">
+  <meta name="twitter:description" content="What 20 top hedge funds are buying, from their SEC 13F filings.">
+  <meta name="twitter:image" content="https://ravalip.com/images/projects/13f.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Hedge Fund 13F Holdings Dashboard",
+        "url": "https://13f-analysis.streamlit.app/",
+        "description": "Tracks the 13F holdings of 20 well-known hedge funds, ranked a few different ways, with a current-quarter snapshot, trends across the trailing year, fund drill-downs and under-the-radar picks.",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any (web browser)",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "creator": { "@type": "Person", "@id": "https://ravalip.com/#person", "name": "Ravali Pochampally", "url": "https://ravalip.com/" },
+        "sameAs": "https://github.com/rphere/13f-analysis"
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://ravalip.com/hedge-fund-13f/",
+        "name": "Hedge Fund 13F Holdings Tracker",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Ravali Pochampally", "item": "https://ravalip.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://ravalip.com/projects.html" },
+            { "@type": "ListItem", "position": 3, "name": "Hedge Fund 13F Holdings Tracker", "item": "https://ravalip.com/hedge-fund-13f/" }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a 13F filing?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A quarterly report that investment managers with more than $100 million in US equities must file with the SEC. It lists their US-listed stock and ETF long positions as of the end of the quarter." }
+          },
+          {
+            "@type": "Question",
+            "name": "How current is the data?",
+            "acceptedAnswer": { "@type": "Answer", "text": "13F filings are due up to 45 days after each quarter ends, so the most recent filed quarter is usually one quarter behind the calendar. The dashboard covers the four most recent fully filed quarters." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a 13F show everything a hedge fund owns?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. It covers US-listed long equity positions only. Short positions, most derivatives, non-US securities and cash are not included, so top holdings means the largest disclosed long stock positions, not the fund's total exposure." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+  <div class="page">
+    <p class="crumb"><a href="../projects.html">← Projects</a></p>
+    <h1>Hedge Fund 13F Holdings Tracker</h1>
+    <p class="lede">A free dashboard that tracks what 20 well-known hedge funds are buying and selling, using the quarterly 13F filings they submit to the SEC. See each fund's largest positions, the stocks the most funds own, how holdings changed over the past year, and how those picks have performed.</p>
+
+    <p class="cta-row">
+      <a class="btn" href="https://13f-analysis.streamlit.app/" target="_blank" rel="noopener">Open the dashboard ↗</a>
+      <a class="btn btn-quiet" href="https://github.com/rphere/13f-analysis" target="_blank" rel="noopener">Source on GitHub</a>
+    </p>
+
+    <a class="hero-shot" href="https://13f-analysis.streamlit.app/" target="_blank" rel="noopener">
+      <img src="../images/projects/13f.png" alt="Hedge Fund 13F Holdings Dashboard showing under-the-radar stock and ETF picks held by top hedge funds" width="933" height="553">
+    </a>
+
+    <h2>What you can do with it</h2>
+    <ul>
+      <li><strong>Insights:</strong> under-the-radar stocks and ETFs that more of these funds own than their size would suggest, plus a leaderboard of how each fund's disclosed stock picks have performed.</li>
+      <li><strong>Snapshot:</strong> the top stock and ETF holdings across the funds for any quarter, weighted either toward the largest funds or toward the best-performing ones.</li>
+      <li><strong>Fund drill-down:</strong> one fund's stock and ETF holdings by share of portfolio for any quarter, and how its disclosed 13F portfolio has performed.</li>
+      <li><strong>Search:</strong> look up any company or ticker to see which of these hedge funds hold it, quarter by quarter.</li>
+      <li><strong>Performance:</strong> 6-month, 1-year, 2-year and 5-year returns for the 100 most widely held securities.</li>
+    </ul>
+
+    <h2>Hedge funds tracked</h2>
+    <p>A curated list of large and well-known funds, chosen from public reporting on assets under management and recent performance.</p>
+    <ul class="fund-list">
+      <li>Bridgewater Associates</li>
+      <li>Citadel Advisors</li>
+      <li>Millennium Management</li>
+      <li>D. E. Shaw &amp; Co.</li>
+      <li>Point72 Asset Management</li>
+      <li>Two Sigma Investments</li>
+      <li>AQR Capital Management</li>
+      <li>Renaissance Technologies</li>
+      <li>Elliott Investment Management</li>
+      <li>Viking Global Investors</li>
+      <li>D1 Capital Partners</li>
+      <li>Lone Pine Capital</li>
+      <li>Tiger Global Management</li>
+      <li>Coatue Management</li>
+      <li>Third Point</li>
+      <li>Pershing Square Capital Management</li>
+      <li>Appaloosa Management</li>
+      <li>Whale Rock Capital Management</li>
+      <li>Baupost Group</li>
+      <li>ValueAct Capital</li>
+    </ul>
+
+    <h2>Good to know</h2>
+    <dl class="faq">
+      <dt>What is a 13F filing?</dt>
+      <dd>A quarterly report that investment managers with more than $100 million in US equities must file with the SEC. It lists their US-listed stock and ETF long positions as of the end of the quarter.</dd>
+      <dt>How current is the data?</dt>
+      <dd>13F filings are due up to 45 days after each quarter ends, so the most recent filed quarter is usually one quarter behind the calendar. The dashboard covers the four most recent fully filed quarters.</dd>
+      <dt>Does a 13F show everything a hedge fund owns?</dt>
+      <dd>No. It covers US-listed long equity positions only. Short positions, most derivatives, non-US securities and cash are not included, so "top holdings" means the largest disclosed long stock positions, not the fund's total exposure.</dd>
+      <dt>Where does the data come from?</dt>
+      <dd>Holdings come directly from SEC EDGAR 13F-HR filings. Returns use market prices as of the last completed trading day before each refresh.</dd>
+    </dl>
+
+    <p class="muted small">Not investment advice.</p>
+  </div>
+</body>
+</html>
