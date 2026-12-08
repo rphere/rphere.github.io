@@ -416,3 +416,28 @@ footer {
 .faq dd { margin: 4px 0 0; color: var(--muted); }
 .small { font-size: 0.85rem; margin-top: 32px; }
 @media (max-width: 700px) { .fund-list { columns: 1; } }
+
+/* ---------- Home: profile photo beside the name ---------- */
+.intro {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 28px;
+}
+.intro-text { flex: 1; min-width: 0; }
+.intro h1 { border-bottom: 0; padding-bottom: 0; }
+.avatar {
+  flex: 0 0 auto;
+  width: 160px;
+  height: 160px;
+  border-radius: 0;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+  box-shadow: 0 6px 20px rgba(31, 35, 40, 0.12);
+}
+@media (max-width: 700px) {
+  .intro { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .intro-text { align-self: stretch; }
+  .avatar { width: 112px; height: 112px; }
+}
